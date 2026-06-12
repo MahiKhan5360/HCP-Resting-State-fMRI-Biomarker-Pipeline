@@ -2,7 +2,7 @@
 
 # HCP Resting-State fMRI Biomarker Pipeline
  
-> 🔒 **This repository will be made publicly available upon acceptance of the associated manuscript. For early access or collaboration inquiries, please contact the corresponding author.**
+> 🔒 **This repository will be made publicly available upon acceptance of the associated manuscript. For early access or collaboration inquiries, please contact the author.**
  
 ---
 
